@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Document</title>
+</head>
+<body>
+    <button type="button" onclick="addBookToLibrary()">Try it</button>
+
+<div id="contact" class="contact-area section-padding">
+	<div class="container">										
+		<div class="section-title text-center">
+			<h1>Agrega un Libro</h1>
+		</div>					
+		<div class="row">
+			<div class="col-lg-7">	
+				<div class="contact">
+					<form class="form" id="form" method="post">
+						<div class="row">
+							<div class="form-group col-md-12">
+								<input type="text" id="bookName" class="form-control" placeholder="Book Name" required="required">
+							</div>
+							<div class="form-group col-md-12">
+								<textarea rows="6" id="description" class="form-control" placeholder="Description" required="required"></textarea>
+							</div>
+                            <div class="form-group col-md-12">
+                                <input type="checkbox" class="form-check-input" id="readStatus">
+                                <label class="form-check-label" for="exampleCheck1">Read Status</label>
+                            </div>
+							<div class="col-md-12 text-center">
+                                <button type="submit" id="enviar" class="btn btn-primary">Submit</button>
+							</div>
+						</div>
+					</form>
+				</div>
+			</div><!--- END COL --> 
+
+		</div><!--- END ROW -->
+	</div><!--- END CONTAINER -->	
+    <div class="container" id="libraryContainer">
+
+    </div>
+</div>
+
+</body>
+<script src="script.js"></script>
+
+</html>
